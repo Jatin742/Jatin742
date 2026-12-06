@@ -53,7 +53,7 @@ A full-stack e-commerce application built using Next.js and MongoDB.
 - Firebase Storage for product media
 - Stripe payment integration
 
-🔗 [Live Demo](https://my-shop-jatin742.vercel.app) | [Source Code](https://github.com/Jatin742/My-Shop)
+🔗 [Live Demo](https://my-shop-six-hazel.vercel.app/) | [Source Code](https://github.com/Jatin742/My-Shop)
 
 **3. Kumo E-Commerce**
 
